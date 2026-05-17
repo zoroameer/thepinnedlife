@@ -1,0 +1,2 @@
+# thepinnedlife
+affilate website
